@@ -43,5 +43,18 @@
         "x": 460,
         "y": 220,
         "wires": []
+    },
+    {
+        "id": "a3501039d0912932",
+        "type": "catch",
+        "z": "a6d6d0478fe0a16e",
+        "name": "",
+        "scope": null,
+        "uncaught": false,
+        "x": 380,
+        "y": 280,
+        "wires": [
+            []
+        ]
     }
 ]
